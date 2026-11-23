@@ -21,7 +21,7 @@ test('netlify.toml publishes only the public/ directory', () => {
 
 test('published files are only the intended browser assets', () => {
   const files = walk(join(root, 'public')).map(p => p.slice(join(root, 'public').length + 1)).sort();
-  assert.deepEqual(files, ['app.js', 'index.html', 'robots.txt']);
+  assert.deepEqual(files, ['app.js', 'index.html', 'robots.txt', 'sb-logo.png']);
 });
 
 test('browser assets contain no sheet IDs, API keys, passwords or server config', () => {

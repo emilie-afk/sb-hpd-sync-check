@@ -92,6 +92,7 @@
       background: white; border-radius: 16px; padding: 36px 40px;
       box-shadow: 0 2px 12px rgba(0,0,0,.1); text-align: center; width: 320px;
     }
+    .gate-logo { display: block; width: 120px; height: auto; margin: 0 auto 14px; }
     .gate-box h2 { font-size: 18px; font-weight: 700; margin: 0 0 6px; }
     .gate-box p  { font-size: 13px; color: #6b7280; margin: 0 0 20px; }
     .gate-box input {
@@ -129,7 +130,8 @@
   <!-- Password gate (shown before data loads) -->
   <div id="gate" hidden>
     <div class="gate-box">
-      <h2>🌿 HPD Dashboard</h2>
+      <img class="gate-logo" src="/sb-logo.png" alt="Succulents Box" width="120" height="14">
+      <h2>HPD Dashboard</h2>
       <p>Enter the password to continue</p>
       <form id="gateForm" autocomplete="on">
         <input type="password" id="pwInput" placeholder="Password" autocomplete="current-password" maxlength="256" required>
